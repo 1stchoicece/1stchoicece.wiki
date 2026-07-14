@@ -1,0 +1,1 @@
+1st Choice Continuing Education provides convenient online courses for [Maryland Electrical License Recertification](https://findaspring.org/members/1stchoicece/) Our state-approved continuing education programs help electricians meet renewal requirements with flexible, affordable, and easy-to-complete training that fits their busy schedules.
