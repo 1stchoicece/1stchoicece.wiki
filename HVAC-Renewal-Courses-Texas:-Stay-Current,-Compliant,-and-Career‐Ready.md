@@ -1,0 +1,1 @@
+Quality [Texas HVAC Continuing Education Courses](https://1stchoicece.blogspot.com/2026/09/hvac-renewal-courses-texas-stay-current.html) can address several important areas of professional development. TDLR-approved coursework may include Texas Occupations Code requirements, administrative rules, mechanical codes, ethics, business practices, and technical requirements.
