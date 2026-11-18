@@ -1,0 +1,1 @@
+1st Choice Continuing Education offers convenient [Texas Beauty License Renewal Courses](https://www.blogbangboom.com/houston-texas-usa/education/1st-choice-continuing-education) to help beauty professionals meet continuing education requirements, renew their licenses, and stay updated on industry standards through flexible and accessible online training.
